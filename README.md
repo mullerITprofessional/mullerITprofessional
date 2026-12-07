@@ -1,110 +1,81 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=010816&height=250&section=header&text=MULUGETA%20HAILU&fontSize=70&animation=fadeIn&fontColor=00cfff" width="100%" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07111f,45:0b2540,100:00cfff&text=MULUGETA%20HAILU&fontColor=ffffff&fontSize=54&fontAlignY=38&desc=SOC%20ANALYST%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=59&descSize=16&animation=fadeIn" alt="Mulugeta Hailu profile banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=00CFFF&center=true&vCenter=true&width=600&lines=Software+Developer;SOC+Analyst+at+INSA;Security-First+Developer;Smart+City+Architect" alt="typing" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00CFFF&center=true&vCenter=true&width=720&lines=Monitoring+%7C+Detecting+%7C+Investigating;Building+secure+and+useful+software;Cybersecurity+%2B+Full-Stack+Engineering" alt="Animated introduction" />
+  <br/>
+  <a href="https://github.com/mullerITprofessional"><img src="https://img.shields.io/badge/GitHub-mullerITprofessional-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/mullerITprofessional"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mulugetahailu617@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mulugetahailu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </div>
 
-<p align="center">
-  <a href="mailto:mulugetahailu617@gmail.com"><img src="https://img.shields.io/badge/Email-mulugetahailu617@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00cfff" /></a>
-  <a href="https://linkedin.com/in/mullerITprofessional"><img src="https://img.shields.io/badge/LinkedIn-Mulugeta%20Hailu-0d1117?style=for-the-badge&logo=linkedin&logoColor=00cfff" /></a>
-  <a href="https://t.me/abbi_h"><img src="https://img.shields.io/badge/Telegram-@abbi__h-0d1117?style=for-the-badge&logo=telegram&logoColor=00cfff" /></a>
-</p>
-
 ---
 
-## 👤 Professional Overview
+## About
 
-| 📍 Location | 🛠️ Focus | 🤝 Philosophy | 📧 Contact |
-| :--- | :--- | :--- | :--- |
-| Addis Ababa, Ethiopia | Cybersecurity & Dev | Security-by-Design | mulugetahailu617@gmail.com |
+I'm an IT professional working across **Security Operations** and **Full-Stack Development**. In my SOC role at **INSA**, I monitor security events, review IDS/SIEM alerts, investigate suspicious network activity, and support detection improvement. Alongside security operations, I build practical software with a focus on usability, reliability, and security.
 
-<br/>
+- 🛡️ **SOC:** Alert triage, event analysis, network traffic inspection, vulnerability assessment
+- 💻 **Development:** Web applications, backend services, APIs, database-driven systems
+- 🔎 **Approach:** Evidence-led investigation, secure-by-design thinking, continuous learning
+- 🌍 **Based in:** Addis Ababa, Ethiopia
 
-> [!IMPORTANT]
-> **Production Mindset:** I specialize in the intersection of **Backend Architecture** and **Security Operations**. My goal is to build systems that are not just "working," but are hardened, observable, and scalable.
-
----
-
-## ⚡ Engineering Impact
-
-*   **🏙️ Woldia Smart City**: Engineered a comprehensive municipal governance system featuring digital maps, biometric police intelligence, and multi-channel citizen reporting (Water/Electric/Crime).
-*   **🛡️ NileGuard**: Built an advanced vulnerability scanner for detecting XSS and SQL Injection with multi-step reconnaissance logic.
-*   **🔐 AxumLock**: Developed a premium cybersecurity suite for unified identity protection and password management with multilingual (English/Amharic) support.
-*   **⛽ Gondar Smart City**: Optimized urban fuel logistics using smart monitoring and real-time state locking.
-*   **🛡️ PhishGuard AI**: AI-driven defensive security tool for detecting phishing attempts and typosquatted domains with multilingual support.
-*   **🔒 SOC Operations**: Engineering automated threat detection and incident response at INSA.
-
----
-
-## 🛠️ Core Competencies
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏗️ Development & Architecture</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=js,nodejs,react,nextjs,python,mongodb,mysql,docker,git,linux,bash&theme=dark" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ Cybersecurity Operations</h3>
-      <p align="center">
-        <strong>🔵 Blue Team (Defensive)</strong><br/>
-        <img src="https://img.shields.io/badge/SIEM-Splunk%20|%20QRadar-00cfff?style=flat-square&logoColor=0d1117" /><br/>
-        <img src="https://img.shields.io/badge/XDR/EDR-Wazuh%20|%20CrowdStrike-00cfff?style=flat-square&logoColor=0d1117" /><br/>
-        <img src="https://img.shields.io/badge/Analytic-Elastic%20|%20SentinelOne-00cfff?style=flat-square&logoColor=0d1117" /><br/>
-        <img src="https://img.shields.io/badge/Monitoring-Suricata%20|%20pfSense-00cfff?style=flat-square&logoColor=0d1117" /><br/>
-        <br/>
-        <strong>🔴 Red Team (Offensive)</strong><br/>
-        <img src="https://img.shields.io/badge/Testing-BurpSuite%20|%20Metasploit-ff4b4b?style=flat-square&logoColor=0d1117" /><br/>
-        <img src="https://img.shields.io/badge/Network-Nmap%20|%20Wireshark-ff4b4b?style=flat-square&logoColor=0d1117" /><br/>
-        <img src="https://img.shields.io/badge/Exploit-SQLmap%20|%20Gobuster-ff4b4b?style=flat-square&logoColor=0d1117" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Stack | Innovation |
-| :--- | :--- | :--- |
-| **[Woldia Smart City](https://github.com/mullerITprofessional)** | `React` `Node.js` `Telegram` | Digital municipality with biometric police systems and citizen reporting bots. |
-| **[AxumLock](https://axumlock.vercel.app/)** | `Node.js` `React` | Premium security suite with English and Amharic support. |
-| **[NileGuard](https://nileguard.vercel.app/)** | `Node.js` `Python` | Real-time threat mapping & automated scanning. |
-| **[Gondar Smart Fuel](https://github.com/mullerITprofessional)** | `React` `Node.js` | Intelligent queue management for municipal logistics. |
-| **[PhishGuard AI](https://phish-guard-ai-ivory-delta.vercel.app/)** | `React` `Node.js` `Python` | AI-driven phishing detection with real-time domain analysis. |
-
----
-
-## 📊 Activity
+## Focus Areas
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mullerITprofessional&theme=tokyonight&bg_color=0d1117&color=00cfff&line=00cfff&point=00cfff&area=true&hide_border=true" width="100%" />
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <h3>🛡️ Security Operations</h3>
+        <img src="https://img.shields.io/badge/SIEM-QRadar%20%7C%20Splunk%20%7C%20Wazuh-0b2540?style=flat-square" alt="SIEM tools" /><br/>
+        <img src="https://img.shields.io/badge/Network-Security%20Onion%20%7C%20Suricata-0b2540?style=flat-square" alt="Network security tools" /><br/>
+        <img src="https://img.shields.io/badge/Analysis-Wireshark%20%7C%20Nmap-0b2540?style=flat-square" alt="Analysis tools" /><br/>
+        <sub>Monitoring · Triage · Traffic analysis · Vulnerability assessment</sub>
+      </td>
+      <td align="center" width="50%">
+        <h3>⚙️ Software Engineering</h3>
+        <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,php,mysql,mongodb,docker,git,linux&theme=dark" alt="Development technologies" /><br/>
+        <sub>Frontend · Backend · APIs · Databases · Linux</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+## Selected Projects
+
+| Project | What it does |
+|---|---|
+| 🔐 **[AxumLock](https://axumlock.vercel.app/)** | A security-focused identity and password management platform with English and Amharic support |
+| 🛡️ **[NileGuard](https://nileguard.vercel.app/)** | A web security assessment project focused on identifying common application vulnerabilities |
+| 🧠 **[Phish-Guard AI](https://phish-guard-ai-ivory-delta.vercel.app/)** | A defensive phishing-analysis tool for suspicious URLs and lookalike domains |
+| 📊 **[LogIQ](https://mulugetahailu.vercel.app/)** | A project focused on making security log analysis and investigation more accessible |
+| 🎓 **Asquala** | An education management system project |
+
+<div align="center">
+  <a href="https://mulugetahailu.vercel.app/"><img src="https://img.shields.io/badge/Explore%20All%20Projects-Visit%20Portfolio-00A6C8?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio projects" /></a>
+</div>
+
+## GitHub Activity
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mullerITprofessional&bg_color=07111f&color=c9d1d9&line=00cfff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mullerITprofessional/mullerITprofessional/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mullerITprofessional/mullerITprofessional/output/github-contribution-grid-snake.svg">
-    <img alt="Snake Animation" src="https://raw.githubusercontent.com/mullerITprofessional/mullerITprofessional/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mullerITprofessional&show_icons=true&hide_border=true&bg_color=07111f&title_color=00cfff&icon_color=00cfff&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mullerITprofessional&layout=compact&hide_border=true&bg_color=07111f&title_color=00cfff&text_color=c9d1d9" alt="Most used languages" />
 </div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mullerITprofessional&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mullerITprofessional&layout=compact&theme=tokyonight" height="150" />
-</p>
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/mullerITprofessional/mullerITprofessional/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+</div>
 
 ---
 
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/mullerITprofessional"><img src="https://img.shields.io/badge/GitHub-00cfff?style=for-the-badge&logo=github&logoColor=0d1117" /></a>
-  <a href="https://linkedin.com/in/mullerITprofessional"><img src="https://img.shields.io/badge/LinkedIn-00cfff?style=for-the-badge&logo=linkedin&logoColor=0d1117" /></a>
-  <a href="https://t.me/abbi_h"><img src="https://img.shields.io/badge/Telegram-00cfff?style=for-the-badge&logo=telegram&logoColor=0d1117" /></a>
-</p>
+<div align="center">
+  <b>Always learning. Always building. Always improving.</b>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00cfff,100:07111f" width="100%" alt="Footer banner" />
+</div>
