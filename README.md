@@ -51,7 +51,18 @@ I'm an IT professional working across **Security Operations** and **Full-Stack D
 | 🛡️ **[NileGuard](https://nileguard.vercel.app/)** | A web security assessment project focused on identifying common application vulnerabilities |
 | 🧠 **[Phish-Guard AI](https://phish-guard-ai-ivory-delta.vercel.app/)** | A defensive phishing-analysis tool for suspicious URLs and lookalike domains |
 | 📊 **[LogIQ](https://mulugetahailu.vercel.app/)** | A project focused on making security log analysis and investigation more accessible |
+| 📱 **[Jewale](https://github.com/mullerITprofessional/jewalle)** | A local-first Android phone health, security, privacy and digital-wellbeing manager built with Kotlin and Jetpack Compose |
 | 🎓 **Asquala** | An education management system project |
+
+<div align="center">
+  <a href="https://github.com/mullerITprofessional/jewalle">
+    <img src="https://raw.githubusercontent.com/mullerITprofessional/myportfolio/main/public/jewale-logo.svg" width="96" alt="Jewale app logo" />
+  </a>
+  <br/>
+  <img src="https://raw.githubusercontent.com/mullerITprofessional/jewalle/main/docs/screenshots/dashboard.png" width="260" alt="Jewale Android dashboard screenshot" />
+  <br/>
+  <sub><a href="https://github.com/mullerITprofessional/jewalle#visual-overview">View all Jewale screenshots and technical details in the repository README</a></sub>
+</div>
 
 <div align="center">
   <a href="https://mulugetahailu.vercel.app/"><img src="https://img.shields.io/badge/Explore%20All%20Projects-Visit%20Portfolio-00A6C8?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio projects" /></a>
