@@ -52,6 +52,7 @@ I'm an IT professional working across **Security Operations** and **Full-Stack D
 | 🧠 **[Phish-Guard AI](https://phish-guard-ai-ivory-delta.vercel.app/)** | A defensive phishing-analysis tool for suspicious URLs and lookalike domains |
 | 📊 **[LogIQ](https://mulugetahailu.vercel.app/)** | A project focused on making security log analysis and investigation more accessible |
 | 📱 **[Jewale](https://github.com/mullerITprofessional/jewalle)** | A local-first Android phone health, security, privacy and digital-wellbeing manager built with Kotlin and Jetpack Compose |
+| 🔐 **[myPass](https://github.com/mullerITprofessional/mypass)** | An offline-only Android personal credential vault using AES-256-GCM, Argon2id, SQLCipher and biometric unlocking |
 | 🎓 **Asquala** | An education management system project |
 
 <div align="center">
@@ -72,6 +73,20 @@ I'm an IT professional working across **Security Operations** and **Full-Stack D
     </tr>
   </table>
   <sub><a href="https://github.com/mullerITprofessional/jewalle#visual-overview">Explore all nine screenshots and technical details</a> · <a href="https://github.com/mullerITprofessional/jewalle/releases/latest/download/jewale-debug.apk">Download Android APK</a></sub>
+</div>
+
+<div align="center">
+  <a href="https://github.com/mullerITprofessional/mypass">
+    <img src="https://raw.githubusercontent.com/mullerITprofessional/mypass/main/app/src/main/res/drawable/app_logo.png" width="96" alt="myPass app logo" />
+  </a>
+  <br/>
+  <b>myPass — Offline Personal Credential Vault</b>
+  <br/>
+  <sub>A private Android vault for logins and credentials, protected by encrypted local storage, master-password authentication and fingerprint unlock. No internet access or cloud synchronization.</sub>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/mullerITprofessional/mypass/main/docs/screenshots/mypass-ui-showcase.jpg" width="720" alt="myPass app interface showcase" />
+  <br/>
+  <sub><a href="https://github.com/mullerITprofessional/mypass#screenshots--ui-showcase">Explore the app and security architecture</a> · <a href="https://github.com/mullerITprofessional/mypass/releases/latest/download/mypass-debug.apk">Download Android APK</a></sub>
 </div>
 
 <div align="center">
