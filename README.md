@@ -59,9 +59,19 @@ I'm an IT professional working across **Security Operations** and **Full-Stack D
     <img src="https://raw.githubusercontent.com/mullerITprofessional/myportfolio/main/public/jewale-logo.svg" width="96" alt="Jewale app logo" />
   </a>
   <br/>
-  <img src="https://raw.githubusercontent.com/mullerITprofessional/jewalle/main/docs/screenshots/dashboard.png" width="260" alt="Jewale Android dashboard screenshot" />
+  <b>Jewale — Mobile Phone Health, Security & Usage Analyzer</b>
   <br/>
-  <sub><a href="https://github.com/mullerITprofessional/jewalle#visual-overview">View all Jewale screenshots and technical details in the repository README</a></sub>
+  <sub>Local-first Android app for device health, app permissions, privacy, storage, caller intelligence and on-device network monitoring.</sub>
+  <br/><br/>
+  <table>
+    <tr>
+      <td align="center"><img src="https://raw.githubusercontent.com/mullerITprofessional/jewalle/main/docs/screenshots/dashboard.png" width="150" alt="Jewale dashboard" /><br/><sub>Dashboard</sub></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/mullerITprofessional/jewalle/main/docs/screenshots/applications.png" width="150" alt="Jewale applications and permissions" /><br/><sub>App Audit</sub></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/mullerITprofessional/jewalle/main/docs/screenshots/activity.png" width="150" alt="Jewale activity analytics" /><br/><sub>Activity</sub></td>
+      <td align="center"><img src="https://raw.githubusercontent.com/mullerITprofessional/jewalle/main/docs/screenshots/network_vpn.png" width="150" alt="Jewale network monitor" /><br/><sub>Network</sub></td>
+    </tr>
+  </table>
+  <sub><a href="https://github.com/mullerITprofessional/jewalle#visual-overview">Explore all nine screenshots and technical details</a> · <a href="https://github.com/mullerITprofessional/jewalle/releases/latest/download/jewale-debug.apk">Download Android APK</a></sub>
 </div>
 
 <div align="center">
