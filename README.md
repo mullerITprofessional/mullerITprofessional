@@ -45,15 +45,26 @@ I'm an IT professional working across **Security Operations** and **Full-Stack D
 
 ## Selected Projects
 
+### Applications & Platforms
+
 | Project | What it does |
 |---|---|
-| 🔐 **[AxumLock](https://axumlock.vercel.app/)** | A security-focused identity and password management platform with English and Amharic support |
-| 🛡️ **[NileGuard](https://nileguard.vercel.app/)** | A web security assessment project focused on identifying common application vulnerabilities |
-| 🧠 **[Phish-Guard AI](https://phish-guard-ai-ivory-delta.vercel.app/)** | A defensive phishing-analysis tool for suspicious URLs and lookalike domains |
-| 📊 **[LogIQ](https://mulugetahailu.vercel.app/)** | A project focused on making security log analysis and investigation more accessible |
-| 📱 **[Jewale](https://github.com/mullerITprofessional/jewalle)** | A local-first Android phone health, security, privacy and digital-wellbeing manager built with Kotlin and Jetpack Compose |
-| 🔐 **[myPass](https://github.com/mullerITprofessional/mypass)** | An offline-only Android personal credential vault using AES-256-GCM, Argon2id, SQLCipher and biometric unlocking |
-| 🎓 **Asquala** | An education management system project |
+| 🇪🇹 **FidelTranslate** | An offline-first Flutter app for English–Amharic translation, dictionary lookup, vocabulary learning, grammar lessons and text-to-speech. Uses local SQLite data and supports learning without an internet connection. |
+| 🔎 **[YeneFind](https://yenefind.vercel.app/)** | A lost-and-found platform that helps people publish, discover and reconnect with lost belongings. |
+| 🔐 **[AxumLock](https://axumlock.vercel.app/)** | A security-focused identity and password management platform with English and Amharic support. |
+| 🛡️ **[NileGuard](https://nileguard.vercel.app/)** | A web security assessment project focused on identifying common application vulnerabilities. |
+| 🧠 **[Phish-Guard AI](https://phish-guard-ai-ivory-delta.vercel.app/)** | A defensive phishing-analysis tool for reviewing suspicious URLs and lookalike domains. |
+| 📊 **[LogIQ](https://mulugetahailu.vercel.app/)** | A browser-based SOC workspace for parsing, analyzing and investigating security logs. |
+| 📱 **[Jewale](https://github.com/mullerITprofessional/jewalle)** | A local-first Android phone health, security, privacy and digital-wellbeing manager built with Kotlin and Jetpack Compose. |
+| 🔐 **[myPass](https://github.com/mullerITprofessional/mypass)** | An offline-only Android personal credential vault using AES-256-GCM, Argon2id, SQLCipher and biometric unlocking. |
+
+### Other Development Projects
+
+| Project | What it does |
+|---|---|
+| 🏦 **[Hahu Bank – Training Edition](https://github.com/mullerITprofessional/hahu_bank-lab)** | A fictional mobile-banking application built for defensive security training, with synthetic data and a React, Node.js and MariaDB stack. |
+| 🏥 **[Hospital Management System](https://github.com/mullerITprofessional/Hospital_management_system)** | A PHP and MySQL application with patient, doctor and administrator workspaces for managing appointments and related workflows. |
+| 🎓 **Asquala** | An education management system project. |
 
 <div align="center">
   <a href="https://github.com/mullerITprofessional/jewalle">
